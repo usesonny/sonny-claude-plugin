@@ -9,8 +9,12 @@
     "url": "https://www.usesonny.com"
   },
   "homepage": "https://www.usesonny.com/docs/mcp",
-  "license": "MIT",
+  "repository": "https://github.com/usesonny/sonny-claude-plugin",
+  "documentationUrl": "https://www.usesonny.com/docs/mcp",
+  "supportUrl": "https://www.usesonny.com/contact",
   "privacyPolicyUrl": "https://www.usesonny.com/privacy",
+  "termsOfServiceUrl": "https://www.usesonny.com/terms",
+  "license": "MIT",
   "icon": "./.claude-plugin/icon.png",
   "keywords": [
     "customer support",
