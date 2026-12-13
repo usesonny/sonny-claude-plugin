@@ -1,0 +1,21 @@
+{
+  "name": "sonny",
+  "displayName": "Sonny",
+  "version": "1.0.0",
+  "description": "Work your Sonny customer support inbox from Claude: see who is waiting, draft and send replies, and keep your help center up to date.",
+  "author": {
+    "name": "TCSC",
+    "email": "support@usesonny.com",
+    "url": "https://www.usesonny.com"
+  },
+  "homepage": "https://www.usesonny.com/docs/mcp",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://www.usesonny.com/privacy",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "customer support",
+    "inbox",
+    "live chat",
+    "help center"
+  ]
+}

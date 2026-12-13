@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sonny": {
+      "type": "http",
+      "url": "https://www.usesonny.com/api/mcp"
+    }
+  }
+}

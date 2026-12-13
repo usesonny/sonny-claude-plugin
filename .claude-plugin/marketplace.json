@@ -1,0 +1,15 @@
+{
+  "name": "sonny",
+  "description": "The Sonny customer support plugin for Claude.",
+  "owner": {
+    "name": "TCSC",
+    "email": "support@usesonny.com"
+  },
+  "plugins": [
+    {
+      "name": "sonny",
+      "source": "./",
+      "description": "Work your Sonny customer support inbox from Claude: see who is waiting, draft and send replies, and keep your help center up to date."
+    }
+  ]
+}
